@@ -1,0 +1,217 @@
+body {
+  background-color: #f5f7fa;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  color: #333333;
+  padding: 20px 0;
+}
+
+.custom-wrapper {
+  max-width: 1140px;
+  margin: 20px auto;
+  background-color: #ffffff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  border: 1px solid #e3e8f0;
+}
+
+/* BANNER */
+.custom-banner {
+  height: auto;
+  min-height: 120px;
+  background: #000000;
+  color: #ffffff;
+  text-align: center;
+  padding: 35px 20px;
+  font-size: 32px;
+  font-weight: bold;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 20px;
+}
+
+/* NAVBAR */
+.custom-nav {
+  background-color: #f8f9fa;
+  border: 1px solid #e2e8f0;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.custom-nav .nav-link {
+  color: #003399;
+  font-size: 14px;
+  font-weight: bold;
+  display: inline-block;
+  padding: 6px 15px;
+  transition: all 0.2s ease-in-out;
+}
+
+.custom-nav .nav-link:hover {
+  color: #cc0000;
+  background-color: #e9ecef;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.custom-nav .nav-link.active {
+  color: #cc0000;
+  text-decoration: underline;
+}
+
+/* Custom separator */
+.custom-nav .nav-item + .nav-item::before {
+  content: "| ";
+  color: #cccccc;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+/* INFO ATAS */
+.custom-info-atas {
+  text-align: right;
+  font-size: 13px;
+  color: #555555;
+  font-style: italic;
+  line-height: 1.6;
+  margin-top: 10px;
+  margin-bottom: 25px;
+  padding: 6px 12px;
+  background-color: #f8f9fa;
+  border-right: 4px solid #336699;
+  float: right;
+  border-radius: 4px;
+}
+
+/* Clear floating info atas */
+#konten {
+  clear: both;
+  padding-top: 20px;
+  padding-bottom: 30px;
+}
+
+/* JUDUL HALAMAN */
+.judul-halaman {
+  font-size: 24px;
+  font-weight: bold;
+  color: #1d3c5f;
+  border-bottom: 2px solid #000000;
+  padding-bottom: 8px;
+  margin-bottom: 25px;
+}
+
+/* HOME PAGE */
+.gambar-artikel {
+  width: 160px;
+  height: 160px;
+  border: 1px solid #e2e8f0;
+  background-color: #f8f9fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666666;
+  font-size: 12px;
+  border-radius: 6px;
+  margin-right: 20px;
+  margin-bottom: 15px;
+}
+
+.gambar-artikel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#artikel p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #444444;
+  margin-bottom: 15px;
+}
+
+/* ABOUT PAGE */
+.foto-about {
+  width: 180px;
+  height: 180px;
+  border: 1px solid #e2e8f0;
+  background-color: #f8f9fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666666;
+  font-size: 12px;
+  border-radius: 6px;
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+.foto-about img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#about-content p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #444444;
+  margin-bottom: 15px;
+}
+
+#tabel-about {
+  margin-top: 25px;
+}
+
+#tabel-about th {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* GALLERY PAGE */
+.gallery-item {
+  border: 1px solid #e2e8f0;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.gallery-item:hover {
+  border-color: #000000;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.gallery-item .keterangan {
+  font-size: 13px;
+  font-weight: bold;
+  color: #333333;
+}
+
+#info-kontak {
+  margin-top: 30px;
+  padding: 20px 25px;
+  line-height: 1.8;
+  color: #495057;
+}
+
+/* FOOTER */
+.custom-footer {
+  background-color: #000000;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px 10px;
+  font-size: 13px;
+  margin-top: 25px;
+}
